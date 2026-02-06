@@ -1,6 +1,6 @@
 function _array_like_to_array(arr, len) {
     if (len == null || len > arr.length) len = arr.length;
-    for(var i = 0, arr2 = new Array(len); i < len; i++)arr2[i] = arr[i];
+    for (var i = 0, arr2 = new Array(len); i < len; i++)arr2[i] = arr[i];
     return arr2;
 }
 function _array_with_holes(arr) {
@@ -21,9 +21,9 @@ function asyncGeneratorStep(gen, resolve, reject, _next, _throw, key, arg) {
     }
 }
 function _async_to_generator(fn) {
-    return function() {
+    return function () {
         var self = this, args = arguments;
-        return new Promise(function(resolve, reject) {
+        return new Promise(function (resolve, reject) {
             var gen = fn.apply(self, args);
             function _next(value) {
                 asyncGeneratorStep(gen, resolve, reject, _next, _throw, "next", value);
@@ -41,7 +41,7 @@ function _class_call_check(instance, Constructor) {
     }
 }
 function _defineProperties(target, props) {
-    for(var i = 0; i < props.length; i++){
+    for (var i = 0; i < props.length; i++) {
         var descriptor = props[i];
         descriptor.enumerable = descriptor.enumerable || false;
         descriptor.configurable = true;
@@ -75,17 +75,17 @@ function _iterable_to_array_limit(arr, i) {
     var _d = false;
     var _s, _e;
     try {
-        for(_i = _i.call(arr); !(_n = (_s = _i.next()).done); _n = true){
+        for (_i = _i.call(arr); !(_n = (_s = _i.next()).done); _n = true) {
             _arr.push(_s.value);
             if (i && _arr.length === i) break;
         }
     } catch (err) {
         _d = true;
         _e = err;
-    } finally{
+    } finally {
         try {
             if (!_n && _i["return"] != null) _i["return"]();
-        } finally{
+        } finally {
             if (_d) throw _e;
         }
     }
@@ -95,15 +95,15 @@ function _non_iterable_rest() {
     throw new TypeError("Invalid attempt to destructure non-iterable instance.\\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.");
 }
 function _object_spread(target) {
-    for(var i = 1; i < arguments.length; i++){
+    for (var i = 1; i < arguments.length; i++) {
         var source = arguments[i] != null ? arguments[i] : {};
         var ownKeys = Object.keys(source);
         if (typeof Object.getOwnPropertySymbols === "function") {
-            ownKeys = ownKeys.concat(Object.getOwnPropertySymbols(source).filter(function(sym) {
+            ownKeys = ownKeys.concat(Object.getOwnPropertySymbols(source).filter(function (sym) {
                 return Object.getOwnPropertyDescriptor(source, sym).enumerable;
             }));
         }
-        ownKeys.forEach(function(key) {
+        ownKeys.forEach(function (key) {
             _define_property(target, key, source[key]);
         });
     }
@@ -123,7 +123,7 @@ function _unsupported_iterable_to_array(o, minLen) {
 function _ts_generator(thisArg, body) {
     var f, y, t, g, _ = {
         label: 0,
-        sent: function() {
+        sent: function () {
             if (t[0] & 1) throw t[1];
             return t[1];
         },
@@ -134,11 +134,11 @@ function _ts_generator(thisArg, body) {
         next: verb(0),
         "throw": verb(1),
         "return": verb(2)
-    }, typeof Symbol === "function" && (g[Symbol.iterator] = function() {
+    }, typeof Symbol === "function" && (g[Symbol.iterator] = function () {
         return this;
     }), g;
     function verb(n) {
-        return function(v) {
+        return function (v) {
             return step([
                 n,
                 v
@@ -147,13 +147,13 @@ function _ts_generator(thisArg, body) {
     }
     function step(op) {
         if (f) throw new TypeError("Generator is already executing.");
-        while(_)try {
+        while (_) try {
             if (f = 1, y && (t = op[0] & 2 ? y["return"] : op[0] ? y["throw"] || ((t = y["return"]) && t.call(y), 0) : y.next) && !(t = t.call(y, op[1])).done) return t;
             if (y = 0, t) op = [
                 op[0] & 2,
                 t.value
             ];
-            switch(op[0]){
+            switch (op[0]) {
                 case 0:
                 case 1:
                     t = op;
@@ -205,7 +205,7 @@ function _ts_generator(thisArg, body) {
                 e
             ];
             y = 0;
-        } finally{
+        } finally {
             f = t = 0;
         }
         if (op[0] & 5) throw op[1];
@@ -222,7 +222,7 @@ import { MusicManager } from './MusicManager.js'; // Import the MusicManager
 import * as Tone from 'https://esm.sh/tone'; // Import Tone to access Transport
 import * as drumManager from './DrumManager.js'; // Import the new drum manager module
 import { WaveformVisualizer } from './WaveformVisualizer.js'; // Import the new waveform visualizer
-export var Game = /*#__PURE__*/ function() {
+export var Game = /*#__PURE__*/ function () {
     "use strict";
     function Game(renderDiv) {
         var _this = this;
@@ -263,60 +263,58 @@ export var Game = /*#__PURE__*/ function() {
         this.beatIndicators = []; // Array to hold the 16 beat indicator meshes
         this.beatIndicatorMaterials = []; // Array to hold the base material for each indicator
         this.beatIndicatorColors = {
-            kick: new THREE.Color("#D72828"),
-            snare: new THREE.Color("#F36E2F"),
-            clap: new THREE.Color("#7B4394"),
-            hihat: new THREE.Color("#84C34E"),
-            off: new THREE.Color("#ffffff") // Off state remains white
+            kick: new THREE.Color("#9b62e5"),
+            snare: new THREE.Color("#f2d221"),
+            clap: new THREE.Color("#39064b"),
+            hihat: new THREE.Color("#05e99d"),
+            off: new THREE.Color("#fff0ce") // Off state cream
         };
         this.beatIndicatorGroup = null; // Group to hold all indicators for easy repositioning
         this.labelColors = {
             evaPurple: {
-                r: 123,
-                g: 67,
-                b: 148,
+                r: 57,
+                g: 6,
+                b: 75,
                 a: 0.9
             },
             evaGreen: {
-                r: 132,
-                g: 195,
-                b: 78,
+                r: 5,
+                g: 233,
+                b: 157,
                 a: 0.9
             },
             evaOrange: {
-                r: 243,
-                g: 110,
-                b: 47,
+                r: 242,
+                g: 210,
+                b: 33,
                 a: 0.9
             },
             evaRed: {
-                r: 215,
-                g: 40,
-                b: 40,
+                r: 155,
+                g: 98,
+                b: 229,
                 a: 0.9
             },
             white: {
                 r: 255,
-                g: 255,
-                b: 255,
+                g: 240,
+                b: 206,
                 a: 1.0
             },
             black: {
-                r: 0,
-                g: 0,
-                b: 0,
+                r: 57,
+                g: 6,
+                b: 75,
                 a: 1.0
             }
         };
         this.waveformColors = [
-            new THREE.Color("#7B4394"),
-            new THREE.Color("#84C34E"),
-            new THREE.Color("#F36E2F"),
-            new THREE.Color("#D72828"),
-            new THREE.Color("#66ffff")
+            new THREE.Color("#a55eed"),
+            new THREE.Color("#f4d716"),
+            new THREE.Color("#05e99d")
         ];
         // Initialize asynchronously
-        this._init().catch(function(error) {
+        this._init().catch(function (error) {
             console.error("Initialization failed:", error);
             _this._showError("Initialization failed. Check console.");
         });
@@ -326,9 +324,9 @@ export var Game = /*#__PURE__*/ function() {
             key: "_init",
             value: function _init() {
                 var _this = this;
-                return _async_to_generator(function() {
-                    return _ts_generator(this, function(_state) {
-                        switch(_state.label){
+                return _async_to_generator(function () {
+                    return _ts_generator(this, function (_state) {
+                        switch (_state.label) {
                             case 0:
                                 _this._setupDOM(); // Sets up basic DOM, including speech bubble container
                                 _this._setupThree();
@@ -379,7 +377,7 @@ export var Game = /*#__PURE__*/ function() {
                 this.videoElement.style.height = '100%';
                 this.videoElement.style.objectFit = 'cover';
                 this.videoElement.style.transform = 'scaleX(-1)'; // Mirror view for intuitive control
-                this.videoElement.style.filter = 'grayscale(100%)'; // Make it black and white
+                // this.videoElement.style.filter = 'grayscale(100%)'; // Make it black and white
                 this.videoElement.autoplay = true;
                 this.videoElement.muted = true; // Mute video to avoid feedback loops if audio was captured
                 this.videoElement.playsInline = true;
@@ -413,9 +411,9 @@ export var Game = /*#__PURE__*/ function() {
                 this.restartHintText.style.opacity = '0.8'; // Slightly faded
                 this.gameOverContainer.appendChild(this.restartHintText);
                 this.renderDiv.appendChild(this.gameOverContainer);
-            // ScoreDisplay removed
-            // Watermelon (Center Emoji Marker) setup removed
-            // Chad Image Marker setup removed
+                // ScoreDisplay removed
+                // Watermelon (Center Emoji Marker) setup removed
+                // Chad Image Marker setup removed
             }
         },
         {
@@ -444,7 +442,7 @@ export var Game = /*#__PURE__*/ function() {
                 directionalLight.position.set(0, 0, 100); // Pointing from behind camera
                 this.scene.add(directionalLight);
                 // Setup hand visualization (palm circles removed, lines will be added later)
-                for(var i = 0; i < 2; i++){
+                for (var i = 0; i < 2; i++) {
                     var lineGroup = new THREE.Group();
                     lineGroup.visible = false;
                     this.scene.add(lineGroup);
@@ -456,17 +454,17 @@ export var Game = /*#__PURE__*/ function() {
                     });
                 }
                 this.handLineMaterial = new THREE.LineBasicMaterial({
-                    color: 0x00ccff,
+                    color: 0x05e99d,
                     linewidth: 8
                 });
                 this.fingertipMaterialHand1 = new THREE.MeshBasicMaterial({
-                    color: 0xffffff,
+                    color: 0xf2d221,
                     side: THREE.DoubleSide
-                }); // White
+                }); // Yellow
                 this.fingertipMaterialHand2 = new THREE.MeshBasicMaterial({
-                    color: 0xffffff,
+                    color: 0xf2d221,
                     side: THREE.DoubleSide
-                }); // White
+                }); // Yellow
                 // Define connections for MediaPipe hand landmarks
                 // See: https://developers.google.com/mediapipe/solutions/vision/hand_landmarker#hand_landmarks
                 this.handConnections = [
@@ -577,7 +575,7 @@ export var Game = /*#__PURE__*/ function() {
                 this._setupBeatIndicatorMaterials(); // Create materials based on drum pattern
                 var indicatorSize = 20;
                 var indicatorGeometry = new THREE.PlaneGeometry(indicatorSize, indicatorSize);
-                for(var i1 = 0; i1 < 16; i1++){
+                for (var i1 = 0; i1 < 16; i1++) {
                     // Use the pre-calculated material for this beat index
                     var indicator = new THREE.Mesh(indicatorGeometry, this.beatIndicatorMaterials[i1]);
                     this.beatIndicatorGroup.add(indicator);
@@ -590,10 +588,10 @@ export var Game = /*#__PURE__*/ function() {
             key: "_loadAssets",
             value: function _loadAssets() {
                 var _this = this;
-                return _async_to_generator(function() {
+                return _async_to_generator(function () {
                     var error;
-                    return _ts_generator(this, function(_state) {
-                        switch(_state.label){
+                    return _ts_generator(this, function (_state) {
+                        switch (_state.label) {
                             case 0:
                                 console.log("Loading assets...");
                                 _state.label = 1;
@@ -635,10 +633,10 @@ export var Game = /*#__PURE__*/ function() {
             key: "_setupHandTracking",
             value: function _setupHandTracking() {
                 var _this = this;
-                return _async_to_generator(function() {
+                return _async_to_generator(function () {
                     var vision, stream, error;
-                    return _ts_generator(this, function(_state) {
-                        switch(_state.label){
+                    return _ts_generator(this, function (_state) {
+                        switch (_state.label) {
                             case 0:
                                 _state.trys.push([
                                     0,
@@ -690,8 +688,8 @@ export var Game = /*#__PURE__*/ function() {
                                 // Wait for video metadata to load to ensure dimensions are available
                                 return [
                                     2,
-                                    new Promise(function(resolve) {
-                                        _this.videoElement.onloadedmetadata = function() {
+                                    new Promise(function (resolve) {
+                                        _this.videoElement.onloadedmetadata = function () {
                                             console.log("Webcam metadata loaded.");
                                             // Adjust video size slightly after metadata is loaded if needed, but CSS handles most
                                             _this.videoElement.style.width = _this.renderDiv.clientWidth + 'px';
@@ -724,17 +722,17 @@ export var Game = /*#__PURE__*/ function() {
                 if (videoTime > this.lastVideoTime) {
                     this.lastVideoTime = videoTime;
                     try {
-                        var _this1, _loop = function(i) {
+                        var _this1, _loop = function (i) {
                             var hand = _this1.hands[i];
                             var wasVisible = hand.landmarks !== null;
                             if (results.landmarks && results.landmarks[i]) {
                                 var currentRawLandmarks = results.landmarks[i];
                                 if (!_this1.lastLandmarkPositions[i] || _this1.lastLandmarkPositions[i].length !== currentRawLandmarks.length) {
-                                    _this1.lastLandmarkPositions[i] = currentRawLandmarks.map(function(lm) {
+                                    _this1.lastLandmarkPositions[i] = currentRawLandmarks.map(function (lm) {
                                         return _object_spread({}, lm);
                                     });
                                 }
-                                var smoothedLandmarks = currentRawLandmarks.map(function(lm, lmIndex) {
+                                var smoothedLandmarks = currentRawLandmarks.map(function (lm, lmIndex) {
                                     var prevLm = _this.lastLandmarkPositions[i][lmIndex];
                                     return {
                                         x: _this.smoothingFactor * lm.x + (1 - _this.smoothingFactor) * prevLm.x,
@@ -742,7 +740,7 @@ export var Game = /*#__PURE__*/ function() {
                                         z: _this.smoothingFactor * lm.z + (1 - _this.smoothingFactor) * prevLm.z
                                     };
                                 });
-                                _this1.lastLandmarkPositions[i] = smoothedLandmarks.map(function(lm) {
+                                _this1.lastLandmarkPositions[i] = smoothedLandmarks.map(function (lm) {
                                     return _object_spread({}, lm);
                                 });
                                 hand.landmarks = smoothedLandmarks;
@@ -765,6 +763,7 @@ export var Game = /*#__PURE__*/ function() {
                                     hand.isFist = isFistNow;
                                     var noteIndex = Math.floor((1 - normY_visible) * scale.length);
                                     var note = scale[Math.max(0, Math.min(scale.length - 1, noteIndex))];
+                                    // Waveform cycles through the 3 new colors
                                     if (_this1.waveformVisualizer) {
                                         var colorIndex = noteIndex % _this1.waveformColors.length;
                                         var newColor = _this1.waveformColors[colorIndex];
@@ -835,7 +834,7 @@ export var Game = /*#__PURE__*/ function() {
                             'C5',
                             'Eb5'
                         ];
-                        for(var i = 0; i < this.hands.length; i++)_this1 = this, _loop(i);
+                        for (var i = 0; i < this.hands.length; i++)_this1 = this, _loop(i);
                     } catch (error) {
                         console.error("Error during hand detection:", error);
                     }
@@ -913,7 +912,7 @@ export var Game = /*#__PURE__*/ function() {
                 this.gameOverText.innerText = message;
                 this.gameOverText.style.color = color;
                 this.restartHintText.style.display = showRestartHint ? 'block' : 'none';
-            // No spawning to stop for template
+                // No spawning to stop for template
             }
         },
         {
@@ -925,10 +924,10 @@ export var Game = /*#__PURE__*/ function() {
                 this.restartHintText.style.display = 'true'; // Show restart hint on error
                 this.gameState = 'error';
                 // No spawning to stop
-                this.hands.forEach(function(hand) {
+                this.hands.forEach(function (hand) {
                     if (hand.lineGroup) hand.lineGroup.visible = false;
                 });
-            // if (this.startButton) this.startButton.style.display = 'none'; // No longer exists
+                // if (this.startButton) this.startButton.style.display = 'none'; // No longer exists
             }
         },
         {
@@ -937,7 +936,7 @@ export var Game = /*#__PURE__*/ function() {
                 var _this = this;
                 console.log("Starting tracking...");
                 // This is now called automatically, so no need to check gameState
-                this.musicManager.start().then(function() {
+                this.musicManager.start().then(function () {
                     drumManager.startSequence(); // Start drums *after* audio context is ready.
                     // Setup the waveform visualizer after the music manager is ready
                     var analyser = _this.musicManager.getAnalyser();
@@ -948,8 +947,8 @@ export var Game = /*#__PURE__*/ function() {
                 this.gameState = 'tracking'; // Changed from 'playing'
                 this.lastVideoTime = -1;
                 this.clock.start();
-            // Removed display of score, castle, chad
-            // Removed _startSpawning()
+                // Removed display of score, castle, chad
+                // Removed _startSpawning()
             }
         },
         {
@@ -957,7 +956,7 @@ export var Game = /*#__PURE__*/ function() {
             value: function _restartGame() {
                 console.log("Restarting tracking...");
                 this.gameOverContainer.style.display = 'none';
-                this.hands.forEach(function(hand) {
+                this.hands.forEach(function (hand) {
                     if (hand.lineGroup) {
                         hand.lineGroup.visible = false;
                     }
@@ -968,7 +967,7 @@ export var Game = /*#__PURE__*/ function() {
                 this.gameState = 'tracking'; // Changed from 'playing'
                 this.lastVideoTime = -1;
                 this.clock.start();
-            // Removed _startSpawning()
+                // Removed _startSpawning()
             }
         },
         {
@@ -1004,7 +1003,7 @@ export var Game = /*#__PURE__*/ function() {
                 var spacing = totalWidth / 16;
                 var startX = -totalWidth / 2 + spacing / 2;
                 var yPos = -height / 2 + 150; // Positioned a bit higher from the bottom
-                this.beatIndicators.forEach(function(indicator, i) {
+                this.beatIndicators.forEach(function (indicator, i) {
                     indicator.position.set(startX + i * spacing, yPos, 1);
                 });
             }
@@ -1013,7 +1012,7 @@ export var Game = /*#__PURE__*/ function() {
             key: "_setupBeatIndicatorMaterials",
             value: function _setupBeatIndicatorMaterials() {
                 // All indicators start as 'off' (white)
-                for(var i = 0; i < 16; i++){
+                for (var i = 0; i < 16; i++) {
                     // We just need one material definition now and will copy it.
                     this.beatIndicatorMaterials[i] = new THREE.MeshBasicMaterial({
                         color: this.beatIndicatorColors.off,
@@ -1094,7 +1093,7 @@ export var Game = /*#__PURE__*/ function() {
                 var states = {};
                 var _iteratorNormalCompletion = true, _didIteratorError = false, _iteratorError = undefined;
                 try {
-                    for(var _iterator = Object.entries(fingertips)[Symbol.iterator](), _step; !(_iteratorNormalCompletion = (_step = _iterator.next()).done); _iteratorNormalCompletion = true){
+                    for (var _iterator = Object.entries(fingertips)[Symbol.iterator](), _step; !(_iteratorNormalCompletion = (_step = _iterator.next()).done); _iteratorNormalCompletion = true) {
                         var _step_value = _sliced_to_array(_step.value, 2), finger = _step_value[0], tipIndex = _step_value[1];
                         var jointIndex = fingerJointsBelowTip[finger];
                         if (landmarks[tipIndex] && landmarks[jointIndex]) {
@@ -1107,12 +1106,12 @@ export var Game = /*#__PURE__*/ function() {
                 } catch (err) {
                     _didIteratorError = true;
                     _iteratorError = err;
-                } finally{
+                } finally {
                     try {
                         if (!_iteratorNormalCompletion && _iterator.return != null) {
                             _iterator.return();
                         }
-                    } finally{
+                    } finally {
                         if (_didIteratorError) {
                             throw _iteratorError;
                         }
@@ -1139,7 +1138,7 @@ export var Game = /*#__PURE__*/ function() {
                 var fistThreshold = 0.1;
                 var _iteratorNormalCompletion = true, _didIteratorError = false, _iteratorError = undefined;
                 try {
-                    for(var _iterator = fingertipsIndices[Symbol.iterator](), _step; !(_iteratorNormalCompletion = (_step = _iterator.next()).done); _iteratorNormalCompletion = true){
+                    for (var _iterator = fingertipsIndices[Symbol.iterator](), _step; !(_iteratorNormalCompletion = (_step = _iterator.next()).done); _iteratorNormalCompletion = true) {
                         var tipIndex = _step.value;
                         var tip = landmarks[tipIndex];
                         var dx = tip.x - palmCenter.x;
@@ -1152,12 +1151,12 @@ export var Game = /*#__PURE__*/ function() {
                 } catch (err) {
                     _didIteratorError = true;
                     _iteratorError = err;
-                } finally{
+                } finally {
                     try {
                         if (!_iteratorNormalCompletion && _iterator.return != null) {
                             _iterator.return();
                         }
-                    } finally{
+                    } finally {
                         if (_didIteratorError) {
                             throw _iteratorError;
                         }
@@ -1173,7 +1172,7 @@ export var Game = /*#__PURE__*/ function() {
                 var hand = this.hands[handIndex];
                 var lineGroup = hand.lineGroup;
                 // Clean up previous frame's objects
-                while(lineGroup.children.length){
+                while (lineGroup.children.length) {
                     var child = lineGroup.children[0];
                     lineGroup.remove(child);
                     if (child.geometry) child.geometry.dispose();
@@ -1187,7 +1186,7 @@ export var Game = /*#__PURE__*/ function() {
                     lineGroup.visible = false;
                     return;
                 }
-                var points3D = landmarks.map(function(lm) {
+                var points3D = landmarks.map(function (lm) {
                     var lmOriginalX = lm.x * videoParams.videoNaturalWidth;
                     var lmOriginalY = lm.y * videoParams.videoNaturalHeight;
                     var normX_visible = (lmOriginalX - videoParams.offsetX) / videoParams.visibleWidth;
@@ -1200,7 +1199,7 @@ export var Game = /*#__PURE__*/ function() {
                 });
                 // --- Draw Skeleton Lines ---
                 var lineZ = 1;
-                this.handConnections.forEach(function(conn) {
+                this.handConnections.forEach(function (conn) {
                     var p1 = points3D[conn[0]];
                     var p2 = points3D[conn[1]];
                     if (p1 && p2) {
@@ -1216,7 +1215,7 @@ export var Game = /*#__PURE__*/ function() {
                 });
                 // --- Draw Fingertip & Wrist Circles ---
                 var fingertipRadius = 8, wristRadius = 12, circleSegments = 16;
-                this.fingertipLandmarkIndices.forEach(function(index) {
+                this.fingertipLandmarkIndices.forEach(function (index) {
                     var landmarkPosition = points3D[index];
                     if (landmarkPosition) {
                         var radius = index === 0 ? wristRadius : fingertipRadius;
@@ -1259,7 +1258,7 @@ export var Game = /*#__PURE__*/ function() {
                             var volumeLabel = this._createTextSprite("Volume: ".concat(velocity.toFixed(2)), {
                                 fontsize: 18,
                                 backgroundColor: this.labelColors.evaOrange,
-                                textColor: this.labelColors.white
+                                textColor: this.labelColors.black
                             });
                             volumeLabel.position.set(midPoint.x, midPoint.y, 2);
                             lineGroup.add(volumeLabel);
@@ -1273,17 +1272,17 @@ export var Game = /*#__PURE__*/ function() {
                         }
                     } else if (handIndex === 1) {
                         var fingerStates = controlData.fingerStates;
-                        var activeDrums = Object.entries(fingerStates).filter(function(param) {
+                        var activeDrums = Object.entries(fingerStates).filter(function (param) {
                             var _param = _sliced_to_array(param, 2), _ = _param[0], isUp = _param[1];
                             return isUp;
-                        }).map(function(param) {
+                        }).map(function (param) {
                             var _param = _sliced_to_array(param, 2), finger = _param[0], _ = _param[1];
                             return drumManager.getFingerToDrumMap()[finger];
                         }).join(', ');
                         var drumLabel = this._createTextSprite("Drums: ".concat(activeDrums || 'None'), {
                             fontsize: 18,
                             backgroundColor: this.labelColors.evaRed,
-                            textColor: this.labelColors.white
+                            textColor: this.labelColors.black
                         });
                         drumLabel.position.set(wristPos.x, wristPos.y + 60, 2);
                         lineGroup.add(drumLabel);
@@ -1323,13 +1322,13 @@ export var Game = /*#__PURE__*/ function() {
                     'clap',
                     'hihat'
                 ];
-                this.beatIndicators.forEach(function(indicator, i) {
+                this.beatIndicators.forEach(function (indicator, i) {
                     // Determine the color for this step based on active drums
                     var stepColor = _this.beatIndicatorColors.off;
                     var isHit = false;
                     var _iteratorNormalCompletion = true, _didIteratorError = false, _iteratorError = undefined;
                     try {
-                        for(var _iterator = drumPriority[Symbol.iterator](), _step; !(_iteratorNormalCompletion = (_step = _iterator.next()).done); _iteratorNormalCompletion = true){
+                        for (var _iterator = drumPriority[Symbol.iterator](), _step; !(_iteratorNormalCompletion = (_step = _iterator.next()).done); _iteratorNormalCompletion = true) {
                             var drum = _step.value;
                             if (activeDrums.has(drum) && drumPattern[drum][i]) {
                                 stepColor = _this.beatIndicatorColors[drum];
@@ -1340,12 +1339,12 @@ export var Game = /*#__PURE__*/ function() {
                     } catch (err) {
                         _didIteratorError = true;
                         _iteratorError = err;
-                    } finally{
+                    } finally {
                         try {
                             if (!_iteratorNormalCompletion && _iterator.return != null) {
                                 _iterator.return();
                             }
-                        } finally{
+                        } finally {
                             if (_didIteratorError) {
                                 throw _iteratorError;
                             }
@@ -1367,7 +1366,7 @@ export var Game = /*#__PURE__*/ function() {
             value: function _setupEventListeners() {
                 var _this = this;
                 // Add click listener for resuming audio context and potentially restarting on error
-                this.renderDiv.addEventListener('click', function() {
+                this.renderDiv.addEventListener('click', function () {
                     _this.musicManager.start(); // Resume audio context on any click
                     if (_this.gameState === 'error') {
                         _this._restartGame();

@@ -4,7 +4,7 @@ function _class_call_check(instance, Constructor) {
     }
 }
 function _defineProperties(target, props) {
-    for(var i = 0; i < props.length; i++){
+    for (var i = 0; i < props.length; i++) {
         var descriptor = props[i];
         descriptor.enumerable = descriptor.enumerable || false;
         descriptor.configurable = true;
@@ -26,7 +26,7 @@ function _instanceof(left, right) {
 }
 import * as THREE from 'three';
 // A class to create and manage a waveform visualizer using Tone.Analyser
-export var WaveformVisualizer = /*#__PURE__*/ function() {
+export var WaveformVisualizer = /*#__PURE__*/ function () {
     "use strict";
     function WaveformVisualizer(scene, analyser, canvasWidth, canvasHeight) {
         _class_call_check(this, WaveformVisualizer);
@@ -42,8 +42,8 @@ export var WaveformVisualizer = /*#__PURE__*/ function() {
         this.height = 450; // The vertical amplitude of the wave
         this.yPosition = 0; // The vertical center of the wave
         this.thickness = 30.0; // The thickness of the line mesh
-        this.currentColor = new THREE.Color('#7B4394');
-        this.targetColor = new THREE.Color('#7B4394');
+        this.currentColor = new THREE.Color('#39064b');
+        this.targetColor = new THREE.Color('#39064b');
         this.uniforms = {
             solidColor: {
                 value: this.currentColor
@@ -68,7 +68,7 @@ export var WaveformVisualizer = /*#__PURE__*/ function() {
                 geometry.setAttribute('position', new THREE.BufferAttribute(positions, 3));
                 geometry.setAttribute('uv', new THREE.BufferAttribute(uvs, 2));
                 var indices = [];
-                for(var i = 0; i < this.bufferLength - 1; i++){
+                for (var i = 0; i < this.bufferLength - 1; i++) {
                     var p1 = i * 2; // top-left
                     var p2 = p1 + 1; // bottom-left
                     var p3 = (i + 1) * 2; // top-right
@@ -98,7 +98,7 @@ export var WaveformVisualizer = /*#__PURE__*/ function() {
                 var startX = -this.width / 2;
                 var xStep = this.width / (this.bufferLength - 1);
                 var halfThickness = this.thickness / 2;
-                for(var i = 0; i < this.bufferLength; i++){
+                for (var i = 0; i < this.bufferLength; i++) {
                     // Apply exponential smoothing
                     this.smoothedDataArray[i] = this.smoothingFactor * this.dataArray[i] + (1 - this.smoothingFactor) * this.smoothedDataArray[i];
                     var x = startX + i * xStep;
